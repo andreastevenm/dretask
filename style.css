@@ -1,0 +1,63 @@
+/* =========================================================
+   DreTask – Custom Styles
+   All Tailwind utility classes live in index.html.
+   This file only contains the custom keyframes / animations
+   and any non-utility rules that cannot be expressed with
+   Tailwind alone.
+   ========================================================= */
+
+/* ----------------------------------------------------------
+   Fade + Slide-Up animation
+   Used on loading screen headings, modals, and section headers
+---------------------------------------------------------- */
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-slide-up {
+    animation: fadeSlideUp 0.5s ease forwards;
+}
+
+/* ----------------------------------------------------------
+   Completed task – strikethrough title
+---------------------------------------------------------- */
+.task-completed .task-title {
+    text-decoration: line-through;
+    color: #94a3b8; /* slate-400 */
+}
+
+/* ----------------------------------------------------------
+   Custom scrollbar – sidebar & main area
+---------------------------------------------------------- */
+::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.35);
+    border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(100, 116, 139, 0.55);
+}
+
+/* ----------------------------------------------------------
+   Loading screen – smooth opacity transition
+   (the JS toggles opacity / display to fade it out)
+---------------------------------------------------------- */
+#loading-screen {
+    transition: opacity 0.5s ease;
+}
