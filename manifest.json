@@ -4,10 +4,16 @@
   "description": "Premium project and task manager",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#172554",
+  "background_color": "#151d2e",
   "theme_color": "#172554",
   "orientation": "portrait-primary",
   "icons": [
+    {
+      "src": "/DreTask_Icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
     {
       "src": "/icon-192.png",
       "sizes": "192x192",

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Dark navy rounded background -->
+  <rect width="1024" height="1024" rx="224" ry="224" fill="#151d2e"/>
+
+  <!-- Blue gradient circle shadow/glow -->
+  <circle cx="512" cy="512" r="340" fill="#1a2a6c" opacity="0.4"/>
+
+  <!-- Blue gradient circle -->
+  <defs>
+    <radialGradient id="circleGrad" cx="40%" cy="35%" r="65%" fx="40%" fy="35%">
+      <stop offset="0%" stop-color="#5bc3eb"/>
+      <stop offset="50%" stop-color="#4a90e2"/>
+      <stop offset="100%" stop-color="#3b5ee8"/>
+    </radialGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="18" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Main circle -->
+  <circle cx="512" cy="512" r="320" fill="url(#circleGrad)" filter="url(#glow)"/>
+
+  <!-- White checkmark -->
+  <path d="M310 520 L440 660 L720 370"
+        stroke="white"
+        stroke-width="88"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        fill="none"
+        opacity="0.97"/>
+
+  <!-- Orange sparkle (top-right) -->
+  <g transform="translate(748, 248)" fill="#f5a623">
+    <path d="M0,-28 L6,-6 L28,0 L6,6 L0,28 L-6,6 L-28,0 L-6,-6 Z"/>
+  </g>
+
+  <!-- Teal sparkle (bottom-left) -->
+  <g transform="translate(268, 738)" fill="#2ec4b6">
+    <path d="M0,-18 L4,-4 L18,0 L4,4 L0,18 L-4,4 L-18,0 L-4,-4 Z"/>
+  </g>
+</svg>
